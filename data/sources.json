@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-24T23:07:00.221099+05:30",
+  "last_checked_at": "2026-12-25T13:01:38.637461+05:30",
   "update_frequency": "4 times daily",
   "update_slots_ist": [
     "06:30",
@@ -52,7 +52,7 @@
       "status": "error",
       "records": 12,
       "url": "https://www.upkrishivipran.in/Default.aspx",
-      "message": "state ticker returned no parseable benchmark rates"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "e-NAM authorised auction feed",

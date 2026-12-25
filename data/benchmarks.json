@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:07:06.763387+05:30",
+  "updated_at": "2026-12-25T13:01:44.749130+05:30",
   "policy": "Every value below is copied from an official government portal. No simulated, random or interpolated figure is stored.",
   "state_benchmark": {
     "title_hi": "उत्तर प्रदेश राज्य-स्तरीय संदर्भ भाव (Benchmark)",
@@ -11,7 +11,7 @@
     "source": "UP Krishi Vipran (Directorate of Agricultural Marketing, UP)",
     "source_url": "https://www.upkrishivipran.in/Default.aspx",
     "status": "cached",
-    "message": "state ticker returned no parseable benchmark rates",
+    "message": "<urlopen error [Errno -2] Name or service not known>",
     "commodities": [
       {
         "commodity": "Wheat",
